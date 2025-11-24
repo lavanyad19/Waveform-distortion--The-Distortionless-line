@@ -188,6 +188,9 @@ Transmission distance
 
 Optical fiber technology tries to implement a similar condition by balancing dispersion and attenuation.
 
+
+
+
 # Conclusion
 
 Waveform distortion occurs when a signal’s components do not attenuate or travel uniformly through a transmission line. The necessary condition for maintaining a distortionless line is:
